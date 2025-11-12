@@ -1,0 +1,5 @@
+{
+  "name": "InstaShop Showcase",
+  "description": "A visually-rich e-commerce storefront inspired by Instagram, allowing users to browse products, manage a shopping cart, and place orders via WhatsApp. Includes a simple admin panel for product management.",
+  "requestFramePermissions": []
+}
